@@ -1,0 +1,17 @@
+{
+  "editais": [
+    {
+      "slug": "rfb-2026-atrfb",
+      "orgao": "Secretaria Especial da Receita Federal do Brasil (RFB)",
+      "banca": "FGV",
+      "formato_prova": "multipla_escolha",
+      "cargo": "Analista-Tributário da Receita Federal do Brasil (ATRFB)",
+      "prova": "2027-03-21",
+      "pdf": "editais/rfb-2026.pdf",
+      "matriz": "matriz/rfb-2026-atrfb.json",
+      "mapas_dir": "mapas/rfb-2026-atrfb",
+      "status": "em_producao",
+      "prioridade": 1
+    }
+  ]
+}

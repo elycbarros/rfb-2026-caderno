@@ -1,0 +1,1044 @@
+/* ============================================================================
+   Caderno de Mapas para Concursos — Identidade RFB 2026 (Dossiê Fiscal v3)
+   Diferenciação clara dos demais cadernos da coleção:
+   - ANPD 2026: Vinho (#6e1b2a) + Ardósia (#24303d)
+   - BACEN 2026: Azul Petróleo (#0f3d5e) + Teal (#0d7377)
+   - RFB 2026: Verde Fiscal Profundo (#12453b) + Ouro/Âmbar (#b47d1e)
+   Suporta A4 Retrato (2 colunas) e A4 Paisagem (3 colunas) + auto-fit.
+   ============================================================================ */
+
+:root {
+  /* Paleta institucional RFB 2026 (Verde Fiscal / Esmeralda + Ouro Âmbar) */
+  --primaria: #12453b;
+  --primaria-clara: #1f6b5c;
+  --acento: #b47d1e;
+
+  /* Neutros de papel e tinta (tom levemente quente para leitura prolongada) */
+  --texto: #1b2421;
+  --texto-forte: #0f1916;
+  --texto-suave: #4a5954;
+  --texto-mudo: #63736d;
+  --borda: #dbe5e1;
+  --borda-media: #bfd0c9;
+  --superficie: #ffffff;
+  --superficie-suave: #f5f9f7;
+
+  /* Cores semânticas (tint suave + acento forte colorblind-safe) */
+  --conceito-bg: #eef6f4;
+  --conceito-acento: #12453b;
+
+  --ideia-bg: #fbf6e8;
+  --ideia-acento: #9a6b14;
+
+  --fluxo-bg: #f4f8f7;
+  --fluxo-acento: #1f6b5c;
+
+  --dev-bg: #ffffff;
+  --dev-faixa: #f2f6f4;
+  --dev-acento: #2d433d;
+
+  /* Exemplo em Azul Safira suave para contrastar com o verde da marca */
+  --exemplo-bg: #eff6ff;
+  --exemplo-acento: #1d4f7a;
+
+  --pegadinha-bg: #fdf2f2;
+  --pegadinha-acento: #a61f24;
+  --ok-cor: #166534;
+
+  --confunda-bg: #f6f3fb;
+  --confunda-acento: #573d8a;
+
+  --memorize-bg: #f5f8f7;
+  --memorize-acento: #12453b;
+
+  --check-bg: #f9f7f2;
+  --check-acento: #7a5718;
+
+  /* Famílias tipográficas (usa fontes modernas se disponíveis; Liberation local) */
+  --font-sans: "Inter", "IBM Plex Sans", "Liberation Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Bitstream Charter", "Liberation Serif", Georgia, serif;
+  --font-mono: "JetBrains Mono", "Liberation Mono", "DejaVu Sans Mono", monospace;
+
+  /* Raios mais retos (estética dossiê fiscal / ficha técnica) */
+  --raio: 1.2mm;
+  --raio-sm: 0.8mm;
+}
+
+@page {
+  size: A4 landscape;
+  margin: 5mm 6mm;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  color: var(--texto);
+  background: var(--superficie);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* ============================================================================
+   Capa "Dossiê Fiscal" — RFB 2026 (faixa superior dupla verde/ouro)
+   ============================================================================ */
+.capa {
+  page-break-after: always;
+  break-after: page;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  min-height: 196mm;
+  max-height: 200mm;
+  text-align: left;
+  padding: 20mm 22mm 18mm;
+  border-top: 10pt solid var(--primaria);
+  border-bottom: 3pt solid var(--primaria);
+  background: linear-gradient(180deg, #f3f8f6 0%, #ffffff 34%, #ffffff 100%);
+  position: relative;
+}
+.capa::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2.6pt;
+  background: var(--acento);
+}
+.capa::after {
+  content: "DOSSIÊ FISCAL · RFB 2026 · ATRFB · FGV";
+  position: absolute;
+  top: 11mm;
+  right: 22mm;
+  font-size: 8pt;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--acento);
+  padding: 1.4mm 3.2mm;
+  border: 0.9pt solid var(--acento);
+  border-radius: var(--raio-sm);
+  background: #fbf6e8;
+}
+.capa h1 {
+  font-family: var(--font-serif);
+  font-size: 31pt;
+  font-weight: 700;
+  color: var(--primaria);
+  margin: 18mm 0 5mm;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  border-bottom: 2.2pt solid var(--acento);
+  padding-bottom: 4mm;
+  width: 100%;
+}
+.capa p {
+  font-size: 11.2pt;
+  line-height: 1.5;
+  color: var(--texto-suave);
+  margin: 2mm 0;
+  max-width: 165mm;
+}
+.capa p:first-of-type {
+  font-size: 12.2pt;
+  font-weight: 700;
+  color: var(--primaria-clara);
+  margin-bottom: 4mm;
+  padding-bottom: 3mm;
+  border-bottom: 0.8pt solid var(--borda);
+  width: 100%;
+}
+
+/* ============================================================================
+   Sumário "Índice Fiscal" (filete duplo verde/ouro)
+   ============================================================================ */
+.sumario {
+  page-break-after: always;
+  break-after: page;
+  padding: 3mm 2mm;
+}
+.sumario h1 {
+  font-family: var(--font-serif);
+  font-size: 16pt;
+  font-weight: 700;
+  color: var(--primaria);
+  border-top: 2pt solid var(--primaria);
+  border-bottom: 1.2pt solid var(--acento);
+  padding: 2mm 0 1.8mm;
+  margin: 0 0 4mm;
+  letter-spacing: -0.01em;
+}
+.sumario ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  column-count: 3;
+  column-gap: 7mm;
+}
+.sumario li {
+  border-bottom: 0.45pt solid #edf2f7;
+  padding: 0.9mm 0;
+  font-size: 7.2pt;
+  line-height: 1.24;
+  break-inside: avoid;
+}
+.sumario a {
+  color: var(--texto);
+  text-decoration: none;
+  display: flex;
+  align-items: baseline;
+  gap: 1.4mm;
+}
+.sumario a:hover {
+  color: var(--primaria);
+}
+.sumario-num {
+  color: var(--texto-mudo);
+  font-size: 0.88em;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+.sumario-titulo {
+  color: var(--texto);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.sumario-pontilhado {
+  flex: 1 1 auto;
+  border-bottom: 0.6pt dotted var(--borda-media);
+  margin: 0 0.8mm;
+  transform: translateY(-0.5mm);
+  min-width: 4mm;
+}
+.sumario-pag {
+  color: var(--primaria);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+  min-width: 4.5mm;
+  text-align: right;
+}
+
+/* ============================================================================
+   Página de 1 Mapa
+   ============================================================================ */
+.mapa {
+  page-break-after: always;
+  break-after: page;
+  break-inside: avoid;
+  page-break-inside: avoid;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5mm;
+  font-size: 7.5pt;
+  line-height: 1.28;
+}
+.mapa:last-child {
+  page-break-after: auto;
+  break-after: auto;
+}
+
+/* Barra superior discreta com etiqueta RFB 2026 */
+.barra-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 6.2pt;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--texto-mudo);
+  padding: 0.4mm 0 0.85mm;
+  border-bottom: 0.8pt solid var(--borda-media);
+  flex-shrink: 0;
+}
+.barra-topo .badge-materia {
+  color: var(--primaria);
+  font-weight: 700;
+}
+
+/* Cabeçalho "Ficha Técnica" — RFB 2026 (tarja verde superior + filete dourado) */
+.cabecalho {
+  background: linear-gradient(90deg, var(--superficie-suave) 0%, #ffffff 78%);
+  border: 0.7pt solid var(--borda);
+  border-top: 2.6pt solid var(--primaria);
+  border-bottom: 1.2pt solid var(--acento);
+  border-radius: 0 0 var(--raio) var(--raio);
+  padding: 2mm 3.4mm 1.85mm;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 5mm;
+  flex-shrink: 0;
+}
+.cabecalho h1 {
+  font-family: var(--font-serif);
+  margin: 0;
+  font-size: 13pt;
+  line-height: 1.16;
+  letter-spacing: -0.01em;
+  text-transform: none;
+  font-weight: 700;
+  color: var(--primaria);
+}
+.cabecalho .subtitulo {
+  margin: 0;
+  font-size: 7.5pt;
+  line-height: 1.28;
+  font-weight: 500;
+  color: var(--texto-suave);
+  text-align: right;
+  max-width: 50%;
+}
+
+/* Fluxo em colunas balanceadas */
+.mapa-colunas {
+  column-count: 3;
+  column-gap: 2.8mm;
+  column-fill: balance;
+  flex: 1 1 auto;
+}
+
+/* ============================================================================
+   Cartões / Blocos Modulares (borda sutil + acento lateral funcional)
+   ============================================================================ */
+.bloco {
+  border: 0.6pt solid var(--borda);
+  border-left: 2.4pt solid var(--dev-acento);
+  border-radius: 0 var(--raio) var(--raio) 0;
+  padding: 1.65mm 2.35mm;
+  background: var(--superficie);
+  display: block;
+  margin-bottom: 1.9mm;
+  break-inside: avoid;
+  page-break-inside: avoid;
+  -webkit-column-break-inside: avoid;
+}
+
+/* Título de bloco limpo (sem pílula escura pesada) */
+.bloco-titulo {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.3mm;
+  font-size: 0.88em;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  color: var(--dev-acento);
+  background: transparent;
+  padding: 0 0 0.7mm;
+  margin: 0 0 0.85mm;
+  border-bottom: 0.6pt solid var(--borda);
+  width: 100%;
+}
+.bloco-titulo svg {
+  width: 2.7mm;
+  height: 2.7mm;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2.0;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+
+.bloco p {
+  margin: 0 0 0.75mm;
+}
+.bloco p:last-child {
+  margin-bottom: 0;
+}
+.bloco ul,
+.bloco ol {
+  margin: 0;
+  padding-left: 3.4mm;
+}
+.bloco li {
+  margin-bottom: 0.5mm;
+}
+.bloco li:last-child {
+  margin-bottom: 0;
+}
+.bloco strong {
+  color: var(--texto-forte);
+  font-weight: 700;
+}
+.bloco code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  background: rgba(18, 69, 59, 0.07);
+  color: var(--primaria);
+  padding: 0.1mm 0.7mm;
+  border-radius: 0.6mm;
+}
+
+.faixa-destaque {
+  margin-top: 1.05mm;
+  padding: 0.9mm 1.7mm;
+  border-radius: var(--raio-sm);
+  background: var(--dev-faixa);
+  font-size: 0.94em;
+  font-weight: 600;
+  color: var(--texto-forte);
+  border-left: 2pt solid var(--acento);
+}
+
+/* ============================================================================
+   Variações Semânticas por Bloco
+   ============================================================================ */
+.bloco.conceito {
+  background: var(--conceito-bg);
+  border-color: #d6e4ee;
+  border-left-color: var(--conceito-acento);
+}
+.bloco.conceito .bloco-titulo {
+  color: var(--conceito-acento);
+  border-bottom-color: #cfe0ec;
+}
+
+.bloco.ideia {
+  background: var(--ideia-bg);
+  border-color: #eadcb6;
+  border-left-color: var(--ideia-acento);
+}
+.bloco.ideia .bloco-titulo {
+  color: var(--ideia-acento);
+  border-bottom-color: #e6d5a9;
+}
+
+.bloco.fluxo {
+  background: var(--fluxo-bg);
+  border-color: var(--borda);
+  border-left: 0.6pt solid var(--borda);
+  border-top: 2pt solid var(--fluxo-acento);
+  border-radius: 0 0 var(--raio) var(--raio);
+  text-align: center;
+}
+.fluxo-raiz {
+  background: var(--primaria);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.96em;
+  padding: 0.95mm 2mm;
+  border-radius: var(--raio-sm);
+  margin-bottom: 0.6mm;
+  letter-spacing: 0.01em;
+}
+.fluxo-raiz strong {
+  color: #ffffff;
+}
+.fluxo-conector {
+  font-size: 0.9em;
+  line-height: 1;
+  color: var(--acento);
+  font-weight: 700;
+  margin-bottom: 0.55mm;
+}
+.fluxo-ramos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.3mm;
+}
+.fluxo-no {
+  border: 0.6pt solid var(--borda-media);
+  background: #ffffff;
+  border-radius: var(--raio-sm);
+  padding: 0.95mm 1.05mm;
+  font-size: 0.88em;
+  line-height: 1.2;
+}
+.fluxo-no strong {
+  display: block;
+  color: var(--acento);
+  font-size: 0.98em;
+  margin-bottom: 0.3mm;
+}
+
+.bloco.desenvolvimento {
+  background: var(--dev-bg);
+  border-color: var(--borda);
+  border-left-color: var(--borda-media);
+}
+.bloco.desenvolvimento .bloco-titulo {
+  color: var(--primaria);
+}
+
+.bloco.exemplo {
+  background: var(--exemplo-bg);
+  border-color: #cfe6d9;
+  border-left-color: var(--exemplo-acento);
+}
+.bloco.exemplo .bloco-titulo {
+  color: var(--exemplo-acento);
+  border-bottom-color: #c6e1d1;
+}
+.etiqueta-item {
+  font-weight: 700;
+  color: var(--exemplo-acento);
+}
+.veredito-erro {
+  color: var(--pegadinha-acento);
+  font-weight: 700;
+}
+
+.bloco.pegadinha {
+  background: var(--pegadinha-bg);
+  border: 0.7pt solid #eccbcb;
+  border-left: 2.8pt solid var(--pegadinha-acento);
+}
+.bloco.pegadinha .bloco-titulo {
+  color: var(--pegadinha-acento);
+  border-bottom-color: #e8c2c2;
+}
+.par-pegadinha {
+  list-style: none;
+  padding-left: 0 !important;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85mm;
+}
+.par-pegadinha li {
+  display: flex;
+  gap: 1.4mm;
+  align-items: flex-start;
+  margin: 0;
+}
+.marca-x {
+  color: var(--pegadinha-acento);
+  font-weight: 800;
+  min-width: 2.7mm;
+}
+.marca-ok {
+  color: var(--ok-cor);
+  font-weight: 800;
+  min-width: 2.7mm;
+}
+
+.bloco.nao-confunda {
+  background: var(--confunda-bg);
+  border-color: #dad5ec;
+  border-left-color: var(--confunda-acento);
+}
+.bloco.nao-confunda .bloco-titulo {
+  color: var(--confunda-acento);
+  border-bottom-color: #d2cce8;
+}
+
+/* Tabelas editoriais leves */
+.bloco table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.91em;
+  line-height: 1.22;
+  margin-top: 0.55mm;
+}
+.bloco th {
+  background: #edf3f8;
+  color: var(--primaria);
+  text-align: left;
+  padding: 0.75mm 1.25mm;
+  font-size: 0.88em;
+  font-weight: 700;
+  letter-spacing: 0.015em;
+  border-bottom: 1pt solid var(--borda-media);
+}
+.bloco td {
+  border-bottom: 0.5pt solid var(--borda);
+  padding: 0.65mm 1.25mm;
+  vertical-align: top;
+}
+.bloco tr:nth-child(even) td {
+  background: rgba(248, 250, 252, 0.75);
+}
+.bloco tr:last-child td {
+  border-bottom: none;
+}
+
+.bloco.memorize {
+  background: var(--memorize-bg);
+  border-color: var(--borda);
+  border-left-color: var(--memorize-acento);
+}
+.bloco.memorize .bloco-titulo {
+  color: var(--memorize-acento);
+}
+
+.bloco.checklist {
+  background: var(--check-bg);
+  border-color: var(--borda);
+  border-left-color: var(--check-acento);
+}
+.bloco.checklist .bloco-titulo {
+  color: var(--check-acento);
+}
+.lista-check {
+  list-style: none;
+  padding-left: 0 !important;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75mm;
+}
+.lista-check li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.4mm;
+  margin: 0;
+}
+.quadrado-check {
+  display: inline-block;
+  width: 2.35mm;
+  height: 2.35mm;
+  min-width: 2.35mm;
+  border: 0.85pt solid var(--primaria-clara);
+  border-radius: 0.45mm;
+  background: #ffffff;
+  margin-top: 0.35mm;
+}
+
+/* Rodapé rastreável discreto */
+.rodape-mapa {
+  margin-top: auto;
+  border-top: 0.6pt solid var(--borda-media);
+  padding-top: 0.9mm;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 3mm;
+  font-size: 5.9pt;
+  color: var(--texto-mudo);
+  flex-shrink: 0;
+}
+.rodape-mapa strong {
+  color: var(--primaria);
+  font-weight: 700;
+}
+.rodape-pag {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: var(--primaria);
+  background: #edf3f8;
+  border: 0.5pt solid #cfe0ec;
+  border-radius: 1mm;
+  padding: 0.45mm 1.6mm;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.rodape-pag:empty {
+  display: none;
+}
+
+/* Compatibilidade com mapas simples */
+.mapa-simples h1 {
+  font-family: var(--font-serif);
+  font-size: 14pt;
+  color: var(--primaria);
+  border-bottom: 2px solid var(--primaria);
+  padding-bottom: 4px;
+}
+.mapa-simples h2 {
+  font-size: 10pt;
+  margin: 8px 0 4px;
+  color: var(--primaria);
+}
+
+/* ============================================================================
+   Visualização em tela (A4 em moldura confortável)
+   ============================================================================ */
+@media screen {
+  body.preview-tela {
+    background: #eef2f6;
+    padding: 20px;
+  }
+  body.preview-tela .mapa,
+  body.preview-tela .capa,
+  body.preview-tela .sumario {
+    width: 297mm;
+    min-height: 210mm;
+    padding: 5mm 6mm;
+    margin: 0 auto 20px;
+    background: #ffffff;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.1);
+    border-radius: 2px;
+  }
+}
+
+@media print {
+  body.preview-tela {
+    background: #ffffff;
+    padding: 0;
+  }
+  body.preview-tela .mapa,
+  body.preview-tela .capa,
+  body.preview-tela .sumario {
+    width: auto;
+    min-height: 0;
+    height: auto;
+    padding: 0;
+    margin: 0;
+    box-shadow: none;
+    border-radius: 0;
+  }
+  body.preview-tela .capa {
+    min-height: 196mm;
+  }
+  body[data-orientacao="retrato"].preview-tela .capa {
+    min-height: 280mm;
+  }
+}
+
+/* ============================================================================
+   Modo RETRATO (A4 210x297mm, 2 colunas balanceadas + auto-fit)
+   ============================================================================ */
+body[data-orientacao="retrato"] .capa {
+  min-height: 280mm;
+  max-height: 286mm;
+  padding: 28mm 18mm 28mm 22mm;
+}
+body[data-orientacao="retrato"] .sumario ul {
+  column-count: 2;
+  column-gap: 8mm;
+}
+body[data-orientacao="retrato"] .cabecalho {
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 0.9mm;
+  padding: 2.1mm 3.4mm;
+}
+body[data-orientacao="retrato"] .cabecalho .subtitulo {
+  text-align: left;
+  max-width: 100%;
+}
+body[data-orientacao="retrato"] .mapa-colunas {
+  column-count: 2;
+  column-gap: 3mm;
+}
+@media screen {
+  body[data-orientacao="retrato"].preview-tela .mapa,
+  body[data-orientacao="retrato"].preview-tela .capa,
+  body[data-orientacao="retrato"].preview-tela .sumario {
+    width: 210mm;
+    min-height: 297mm;
+    padding: 5.5mm 6mm;
+  }
+}
+
+/* ============================================================================
+   Anexos Estratégicos (Infográficos SVG Vetoriais — 1 pág. A4 cada)
+   ============================================================================ */
+.sumario-sep {
+  margin-top: 2mm;
+  padding: 1.1mm 0 0.5mm !important;
+  font-size: 6.4pt !important;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--acento);
+  border-bottom: 1pt solid var(--acento) !important;
+}
+.sumario-anexo .sumario-sigla {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.8mm;
+  height: 3.2mm;
+  border-radius: 0.6mm;
+  background: var(--acento);
+  color: #ffffff;
+  font-size: 0.8em;
+  font-weight: 700;
+}
+
+.anexo {
+  page-break-after: always;
+  break-after: page;
+  break-inside: avoid;
+  page-break-inside: avoid;
+  display: flex;
+  flex-direction: column;
+  gap: 2.2mm;
+  min-height: 284mm;
+  max-height: 286mm;
+  font-size: 8.2pt;
+  line-height: 1.3;
+}
+.anexo:last-child {
+  page-break-after: auto;
+  break-after: auto;
+}
+.anexo-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 2.6mm;
+  flex: 1 1 auto;
+}
+.anexo-cols-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.6mm;
+}
+.anexo-cols-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 2.4mm;
+}
+.anexo-card {
+  background: var(--superficie);
+  border: 0.65pt solid var(--borda);
+  border-top: 2pt solid var(--primaria);
+  border-radius: 0 0 var(--raio) var(--raio);
+  padding: 2.4mm 3mm;
+}
+.anexo-card-accent-red {
+  background: var(--pegadinha-bg);
+  border-color: #eccbcb;
+  border-top-color: var(--pegadinha-acento);
+}
+.anexo-card-accent-teal {
+  background: #f0f8f8;
+  border-color: #c6e0e0;
+  border-top-color: var(--acento);
+}
+.anexo-card-accent-amber {
+  background: var(--ideia-bg);
+  border-color: #eadcb6;
+  border-top-color: var(--ideia-acento);
+}
+.anexo-card-accent-navy {
+  background: var(--conceito-bg);
+  border-color: #cfe0ec;
+  border-top-color: var(--primaria);
+}
+.anexo-card-title {
+  font-size: 8.4pt;
+  font-weight: 700;
+  color: var(--primaria);
+  margin: 0 0 1.8mm;
+  padding-bottom: 0.9mm;
+  border-bottom: 0.5pt solid var(--borda);
+}
+.anexo-card-accent-red .anexo-card-title { color: var(--pegadinha-acento); }
+.anexo-card-accent-teal .anexo-card-title { color: var(--acento); }
+.anexo-card-accent-amber .anexo-card-title { color: var(--ideia-acento); }
+
+.anexo-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  font-family: var(--font-sans);
+}
+.anexo-insight {
+  margin-top: 1.8mm;
+  padding: 1.4mm 2.2mm;
+  background: var(--conceito-bg);
+  border-left: 2.5pt solid var(--primaria);
+  border-radius: 0 var(--raio-sm) var(--raio-sm) 0;
+  font-size: 7.7pt;
+  color: var(--texto-forte);
+}
+.anexo-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2mm;
+  margin: 1mm 0 1.6mm;
+}
+.anexo-kpi {
+  background: #ffffff;
+  border: 0.55pt solid var(--borda);
+  border-radius: var(--raio-sm);
+  padding: 1.6mm 1.2mm;
+  text-align: center;
+}
+.anexo-kpi strong {
+  display: block;
+  font-size: 13pt;
+  color: var(--primaria);
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.anexo-card-accent-red .anexo-kpi strong { color: var(--pegadinha-acento); }
+.anexo-card-accent-teal .anexo-kpi strong { color: var(--acento); }
+.anexo-kpi span {
+  font-size: 6.8pt;
+  color: var(--texto-suave);
+  font-weight: 600;
+}
+.anexo-note {
+  margin: 0;
+  font-size: 7.3pt;
+  color: var(--texto-suave);
+  line-height: 1.28;
+}
+.anexo-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 7.6pt;
+  line-height: 1.28;
+}
+.anexo-table th {
+  background: #edf3f8;
+  color: var(--primaria);
+  text-align: left;
+  padding: 1.2mm 1.8mm;
+  font-weight: 700;
+  border-bottom: 1pt solid var(--borda-media);
+}
+.anexo-table td {
+  padding: 1.1mm 1.8mm;
+  border-bottom: 0.5pt solid var(--borda);
+  vertical-align: top;
+}
+.anexo-table tr:last-child td { border-bottom: none; }
+
+.anexo-mini {
+  text-align: center;
+  padding: 2.8mm 2.2mm;
+  border-top-color: var(--acento);
+}
+.anexo-mini-num {
+  font-family: var(--font-serif);
+  font-size: 14.5pt;
+  font-weight: 700;
+  color: var(--primaria);
+  line-height: 1.15;
+}
+.anexo-mini-label {
+  font-size: 7.6pt;
+  font-weight: 700;
+  color: var(--acento);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin: 0.8mm 0 1mm;
+}
+.anexo-mini p {
+  margin: 0;
+  font-size: 7.1pt;
+  color: var(--texto-suave);
+  line-height: 1.28;
+}
+.anexo-list {
+  margin: 0;
+  padding-left: 3.8mm;
+  font-size: 7.5pt;
+  line-height: 1.35;
+}
+.anexo-list li { margin-bottom: 1mm; }
+.anexo-list li:last-child { margin-bottom: 0; }
+
+/* Anexo C — Folha de Ouro */
+.gold-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.1mm;
+}
+.gold-pair {
+  background: #ffffff;
+  border: 0.6pt solid var(--borda);
+  border-radius: var(--raio-sm);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.gold-head {
+  background: #edf3f8;
+  color: var(--primaria);
+  font-weight: 700;
+  font-size: 7.4pt;
+  padding: 1mm 1.8mm;
+  border-bottom: 0.5pt solid var(--borda-media);
+}
+.gold-head code {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  color: var(--primaria);
+}
+.gold-side {
+  padding: 1.05mm 1.8mm;
+  font-size: 7.2pt;
+  line-height: 1.25;
+  border-bottom: 0.4pt dashed var(--borda);
+}
+.gold-side:last-child { border-bottom: none; }
+.gold-alt {
+  background: #f8fafc;
+}
+.gold-side code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  background: rgba(18, 69, 59, 0.07);
+  padding: 0 0.5mm;
+  border-radius: 0.5mm;
+}
+
+.quick-pills {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.4mm 2.5mm;
+  font-size: 7.25pt;
+  line-height: 1.28;
+}
+.quick-pills span {
+  background: #ffffff;
+  border: 0.5pt solid #cfe0ec;
+  border-left: 2pt solid var(--acento);
+  border-radius: 0 var(--raio-sm) var(--raio-sm) 0;
+  padding: 0.95mm 1.6mm;
+}
+.quick-pills code {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  color: var(--primaria);
+}
+
+/* Anexo D — Chips de gráfico */
+.chart-chips {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.8mm;
+}
+.chart-chip {
+  background: #f8fafc;
+  border: 0.55pt solid var(--borda);
+  border-left: 2pt solid var(--primaria);
+  border-radius: 0 var(--raio-sm) var(--raio-sm) 0;
+  padding: 1.3mm 1.8mm;
+}
+.chart-chip strong {
+  display: block;
+  font-size: 7.4pt;
+  color: var(--primaria);
+}
+.chart-chip span {
+  font-size: 7pt;
+  color: var(--texto-suave);
+}
+
+@media screen {
+  body[data-orientacao="retrato"].preview-tela .anexo {
+    width: 210mm;
+    min-height: 297mm;
+    max-height: none;
+    padding: 5.5mm 6mm;
+    margin: 0 auto 20px;
+    background: #ffffff;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.1);
+  }
+}
+@media print {
+  body.preview-tela .anexo {
+    width: auto;
+    min-height: 284mm;
+    max-height: 286mm;
+    padding: 0;
+    margin: 0;
+    box-shadow: none;
+  }
+}
