@@ -14,7 +14,7 @@ fonte: CF/88 (Constituição.pdf), arts. 153 e 177, § 4º; CTN (L5172COMPILADO.
 # IPI, IOF, ITR e CIDE-Combustíveis
 
 ## Conceito-chave
-Quatro tributos federais com forte perfil **extrafiscal** ou regulatório: **IPI** (produtos industrializados — CTN, arts. 46–51), **IOF** (crédito, câmbio, seguro e títulos — CTN, arts. 63–67), **ITR** (propriedade territorial rural — CTN, arts. 29–31) e **CIDE-Combustíveis** (intervenção no domínio econômico sobre combustíveis `[VERIFICAR: Lei nº 10.336/2001]`).
+Quatro tributos federais com forte perfil **extrafiscal** ou regulatório: **IPI** (produtos industrializados — CTN, arts. 46–51), **IOF** (crédito, câmbio, seguro e títulos — CTN, arts. 63–67), **ITR** (propriedade territorial rural — CTN, arts. 29–31) e **CIDE-Combustíveis** (intervenção no domínio econômico sobre combustíveis — **Lei nº 10.336/2001**).
 
 ## Esquema
 - Raiz: **4 Tributos Federais Regulatórios**
@@ -85,4 +85,4 @@ Um produtor importa mercadoria industrializada que é apreendida e posteriorment
 - [ ] Sei os 3 fatos geradores do IPI (CTN, art. 46)?
 - [ ] Lembro que a base do IOF-seguro é o **prêmio**, não o valor segurado?
 - [ ] Sei o critério territorial do ITR (art. 29) e sua base (art. 30)?
-- [ ] Conferi os `[VERIFICAR]` (CF/88, RIOF, Lei 9.393/1996 e Lei 10.336/2001)?
+- [ ] Revisei CF/88, RIPI, RIOF, ITR e CIDE-Combustíveis (`fontes/rfb-2026-atrfb/`)?

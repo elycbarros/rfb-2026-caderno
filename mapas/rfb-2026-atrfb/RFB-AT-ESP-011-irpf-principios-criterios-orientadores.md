@@ -83,4 +83,4 @@ Um servidor recebe salário mensal (com IRRF), aluguel de imóvel pago por outra
 - [ ] Lembro que disponibilidade pode ser econômica **ou** jurídica?
 - [ ] Sei que a fonte pagadora é responsável, não contribuinte (art. 45, p.ú.)?
 - [ ] Separo o que entra no ajuste anual da tributação exclusiva/definitiva?
-- [ ] Conferi os `[VERIFICAR]` de CF/88 e legislação esparsa do IRPF antes da prova?
+- [ ] Revisei CF/88, RIR/2018 e leis esparsas do IRPF (`fontes/rfb-2026-atrfb/`)?

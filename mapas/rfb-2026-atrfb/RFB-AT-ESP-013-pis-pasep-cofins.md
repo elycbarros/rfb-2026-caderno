@@ -86,4 +86,4 @@ Indústria no regime não cumulativo paga no mês: R$ 50.000 de energia elétric
 - [ ] Lembro que mão de obra e aluguel pagos a PF **não** geram crédito?
 - [ ] Diferencio desconto incondicional (exclui da base) de condicional (não exclui)?
 - [ ] Sei citar ao menos 3 exceções de empresas que ficam no cumulativo?
-- [ ] Conferi os `[VERIFICAR]` da Lei nº 9.718/1998 e CF/88?
+- [ ] Revisei o regime cumulativo (`L9718.pdf`) e imunidades na CF/88?

@@ -1042,3 +1042,201 @@ body[data-orientacao="retrato"] .mapa-colunas {
     box-shadow: none;
   }
 }
+
+/* ===== CAPA DOSSIÊ FISCAL v4 (PREMIUM) ===== */
+.capa.capa-dossie {
+  padding: 0;
+  border: 0;
+  background: #ffffff;
+  justify-content: space-between;
+  align-items: stretch;
+  min-height: 196mm;
+  max-height: 200mm;
+  overflow: hidden;
+  border-radius: 1.5mm;
+  box-shadow: 0 2px 10px rgba(18, 69, 59, 0.08);
+}
+body[data-orientacao="retrato"] .capa.capa-dossie {
+  min-height: 282mm;
+  max-height: 286mm;
+}
+.capa.capa-dossie::before,
+.capa.capa-dossie::after {
+  content: none;
+  display: none;
+}
+.capa-hero {
+  position: relative;
+  background: linear-gradient(135deg, #0d332c 0%, #12453b 58%, #1f6b5c 100%);
+  color: #ffffff;
+  padding: 16mm 18mm 14mm;
+  border-bottom: 4pt solid #b47d1e;
+  overflow: hidden;
+}
+body[data-orientacao="retrato"] .capa-hero {
+  padding: 24mm 18mm 20mm;
+}
+.capa-pattern {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.capa-hero-top {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12mm;
+  gap: 4mm;
+}
+body[data-orientacao="retrato"] .capa-hero-top {
+  margin-bottom: 22mm;
+}
+.capa-selo {
+  font-size: 7.5pt;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: #fdf6e3;
+  background: rgba(180, 125, 30, 0.92);
+  padding: 1.6mm 3.6mm;
+  border-radius: 1mm;
+}
+.capa-banca {
+  font-size: 7.5pt;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #dcebe6;
+  border: 0.8pt solid rgba(255, 255, 255, 0.35);
+  padding: 1.3mm 3.2mm;
+  border-radius: 1mm;
+}
+.capa-hero-body {
+  position: relative;
+}
+.capa-eyebrow {
+  font-size: 8pt;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: #e6c67c;
+  margin-bottom: 3mm;
+}
+.capa.capa-dossie .capa-hero h1 {
+  font-family: var(--font-serif);
+  font-size: 27pt;
+  line-height: 1.12;
+  font-weight: 700;
+  color: #ffffff;
+  border: 0;
+  margin: 0 0 4mm;
+  padding: 0;
+  letter-spacing: -0.015em;
+}
+body[data-orientacao="retrato"] .capa.capa-dossie .capa-hero h1 {
+  font-size: 30pt;
+}
+.capa.capa-dossie .capa-subtitulo {
+  font-size: 10.2pt;
+  line-height: 1.48;
+  color: #e3f0ec;
+  margin: 0;
+  max-width: 175mm;
+}
+.capa-corpo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8mm;
+  padding: 10mm 18mm;
+  background: linear-gradient(180deg, #f6faf8 0%, #ffffff 55%);
+}
+body[data-orientacao="retrato"] .capa-corpo {
+  gap: 12mm;
+  padding: 16mm 18mm;
+}
+.capa-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4mm;
+}
+.capa-stat {
+  background: #ffffff;
+  border: 0.9pt solid #d4e2dc;
+  border-top: 2.6pt solid #12453b;
+  border-radius: 1.2mm;
+  padding: 4mm 3mm;
+  text-align: center;
+}
+.capa-stat-num {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 18pt;
+  font-weight: 700;
+  color: #12453b;
+  line-height: 1.1;
+}
+.capa-stat-lbl {
+  display: block;
+  font-size: 7.4pt;
+  font-weight: 600;
+  color: #556b64;
+  margin-top: 1.2mm;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.capa-materias {
+  background: #ffffff;
+  border: 0.9pt solid #d4e2dc;
+  border-left: 3.2pt solid #b47d1e;
+  border-radius: 1.2mm;
+  padding: 4.5mm 5mm;
+}
+.capa-materias-titulo {
+  font-size: 7.2pt;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: #b47d1e;
+  margin-bottom: 2.8mm;
+}
+.capa-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.2mm;
+}
+.capa-chip {
+  font-size: 8.5pt;
+  font-weight: 600;
+  color: #12453b;
+  background: #ebf3f0;
+  border: 0.7pt solid #c8dcd4;
+  border-radius: 1mm;
+  padding: 1.4mm 3.2mm;
+}
+.capa-guia {
+  font-size: 8.6pt;
+  line-height: 1.45;
+  color: #365048;
+  background: #fbf6e8;
+  border: 0.8pt solid #e8d5a3;
+  border-radius: 1.2mm;
+  padding: 3.5mm 4.8mm;
+}
+.capa-rodape {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4mm 18mm;
+  background: #12453b;
+  color: #d9e8e3;
+  font-size: 7.6pt;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  border-top: 1.8pt solid #b47d1e;
+}
+.capa-rodape-dir {
+  color: #f0d797;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}

@@ -457,13 +457,63 @@ def main():
                 )
 
         sumario = "".join(sumario_itens)
-        capa_sub = f"{len(mapas)} mapas"
-        if anexos_list:
-            capa_sub += f" • {len(anexos_list)} anexos"
-        capa_sub += f" • {total_pags} páginas"
+        # Estatísticas dinâmicas para a capa
+        materias_unicas = []
+        for _, arq_nome, _, _ in mapas:
+            arq_p = Path(args.entrada) / arq_nome
+            if arq_p.is_file():
+                m_meta, _ = parse_frontmatter(arq_p.read_text(encoding="utf-8"))
+                mat = (m_meta.get("materia") or "").strip()
+                if mat and mat not in materias_unicas:
+                    materias_unicas.append(mat)
+        n_mat = len(materias_unicas)
+        materias_html = "".join(
+            f'<span class="capa-chip">{html.escape(m)}</span>' for m in materias_unicas
+        )
+        capa_sub_extra = f" • {len(anexos_list)} anexos" if anexos_list else ""
         capa = (
-            f'<section class="capa"><h1>{html.escape(titulo_vol)}</h1>'
-            f"<p>{capa_sub}</p></section>"
+            '<section class="capa capa-dossie">'
+            '<div class="capa-hero">'
+            '<svg class="capa-pattern" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'
+            '<defs><pattern id="grid-rfb" width="24" height="24" patternUnits="userSpaceOnUse">'
+            '<path d="M24 0H0v24" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="0.8"/>'
+            '</pattern></defs>'
+            '<rect width="400" height="200" fill="url(#grid-rfb)"/>'
+            '<circle cx="355" cy="48" r="78" fill="none" stroke="rgba(180,125,30,0.28)" stroke-width="1.2"/>'
+            '<circle cx="355" cy="48" r="52" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="0.9"/>'
+            '</svg>'
+            '<div class="capa-hero-top">'
+            '<span class="capa-selo">DOSSIÊ FISCAL · RFB 2026</span>'
+            '<span class="capa-banca">BANCA FGV · EDITAL Nº 1/2026</span>'
+            '</div>'
+            '<div class="capa-hero-body">'
+            '<div class="capa-eyebrow">CADERNO DE MAPAS MENTAIS DE REVISÃO</div>'
+            f'<h1>{html.escape(titulo_vol)}</h1>'
+            '<p class="capa-subtitulo">Analista-Tributário da Receita Federal do Brasil (ATRFB) — '
+            '1 página A4 por tema, com fontes primárias oficiais e pegadinhas no padrão FGV.</p>'
+            '</div>'
+            '</div>'
+            '<div class="capa-corpo">'
+            '<div class="capa-stats">'
+            f'<div class="capa-stat"><span class="capa-stat-num">{len(mapas)}</span><span class="capa-stat-lbl">Mapas de 1 página</span></div>'
+            f'<div class="capa-stat"><span class="capa-stat-num">{total_pags}</span><span class="capa-stat-lbl">Páginas totais{capa_sub_extra}</span></div>'
+            f'<div class="capa-stat"><span class="capa-stat-num">{n_mat}</span><span class="capa-stat-lbl">Disciplinas cobertas</span></div>'
+            '<div class="capa-stat"><span class="capa-stat-num">21/03/27</span><span class="capa-stat-lbl">Data da prova</span></div>'
+            '</div>'
+            '<div class="capa-materias">'
+            '<div class="capa-materias-titulo">DISCIPLINAS DESTE VOLUME</div>'
+            f'<div class="capa-chips">{materias_html}</div>'
+            '</div>'
+            '<div class="capa-guia">'
+            '<div><strong>Como revisar:</strong> leia o <em>Conceito-chave</em>, confira o <em>Exemplo prático</em>, '
+            'trave nas <em>Pegadinhas FGV</em> e valide no <em>Checklist</em>.</div>'
+            '</div>'
+            '</div>'
+            '<div class="capa-rodape">'
+            '<span>Dossiê Fiscal · Uso pessoal de revisão · Baseado em legislação oficial</span>'
+            '<span class="capa-rodape-dir">ATRFB • 2026/2027</span>'
+            '</div>'
+            '</section>'
         )
         indice = f'<section class="sumario"><h1>Sumário</h1><ul>{sumario}</ul></section>'
         corpo = capa + indice + "".join(secoes_paginadas) + "".join(anexos_html_parts)

@@ -27,7 +27,7 @@ Na prova FGV, o que mais cai são: (1) **limites de ME/EPP** e início de ativid
 
 ## ME/EPP, inscrição/baixa e vedações (LC nº 123/2006, arts. 3º, 9º e 17)
 - **ME (art. 3º, I):** receita bruta anual ≤ **R$ 360.000,00**.
-- **EPP (art. 3º, II):** receita bruta anual > R$ 360.000,00 e ≤ **R$ 4.800.000,00** (há sublimite de **R$ 3,6 milhões** para ICMS/ISS `[VERIFICAR: art. 19 e 20 da LC 123/2006]`).
+- **EPP (art. 3º, II):** receita bruta anual > R$ 360.000,00 e ≤ **R$ 4.800.000,00** (há sublimite de **R$ 3,6 milhões** para ICMS/ISS — LC 123/2006, `Lcp_123.pdf`).
 - **Inscrição e baixa (art. 9º):** registro/baixa ocorrem independentemente da regularidade de obrigações tributárias, previdenciárias ou trabalhistas, sem prejuízo das responsabilidades do empresário/sócios.
 - **Vedações ao ingresso (art. 3º, § 4º e art. 17):** não pode optar quem tenha sócio **pessoa jurídica**, seja **sociedade por ações (S/A)**, seja filial/sucursal de PJ domiciliada no exterior, ou exerça atividade vedada (ex.: banco/financeira).
 
@@ -46,7 +46,7 @@ Na prova FGV, o que mais cai são: (1) **limites de ME/EPP** e início de ativid
 - **Exclusão:** pode ser por **opção** ou **obrigatória** (ultrapassagem de limite, prática de infração, vedação legal). Em regra, produz efeitos no ano-calendário seguinte ou no mês seguinte (se exceder em mais de **20%** o limite, efeitos são do mês seguinte).
 - **Fiscalização:** competência comum da **RFB, Estados, DF e Municípios** (convênios), vedada a cobrança de taxas de fiscalização em desacordo com a lei.
 - **Omissão de receita:** apurada e lançada com acréscimos legais; não cabe exclusão automática de ofício sem contraditório/ampla defesa.
-- **Processo administrativo:** contencioso segue a legislação do ente autuante (União para tributos federais/unificados via CARF/DRJ, salvo exceções `[VERIFICAR: arts. 39 e 40 da LC 123/2006]`).
+- **Processo administrativo:** contencioso segue a legislação do ente autuante (União para tributos federais/unificados via CARF/DRJ, salvo exceções — LC 123/2006, `Lcp_123.pdf`).
 
 > **Síntese:** ultrapassou em até **20%** o limite = exclusão no **ano seguinte**; mais de **20%** = **mês seguinte**.
 
@@ -84,4 +84,4 @@ Uma EPP optante pelo Simples Nacional quer encerrar suas atividades, mas possui 
 - [ ] Decorei os 8 tributos dentro do DAS e os principais que ficam fora?
 - [ ] Lembro da regra de baixa sem exigência de quitação prévia (art. 9º)?
 - [ ] Sei a exceção de transferência de crédito de ICMS (art. 23, § 1º)?
-- [ ] Conferi os `[VERIFICAR]` (arts. 19–20 e 39–40 na `Lcp_123.pdf`)?
+- [ ] Revisei sublimite e contencioso na `Lcp_123.pdf`?

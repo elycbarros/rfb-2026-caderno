@@ -46,7 +46,7 @@ Na prova FGV, os 3 pontos mais cobrados são: (1) **parcelas que integram × nã
 - **Decadência e prescrição:** **5 anos** (CTN, arts. 173 e 174) — os antigos prazos de 10 anos da Lei 8.212 (arts. 45 e 46) foram declarados inconstitucionais pelo STF.
 - **Cessão de mão de obra (art. 31):** empresa contratante deve **reter 11%** do valor bruto da nota fiscal/fatura de prestação de serviços e recolher em nome da cedente.
 - **Responsabilidade solidária:** ocorre na construção civil (proprietário/incorporador) e em empresas de **grupo econômico** (art. 30, IX).
-- **Ilícito previdenciário:** apropriação indébita previdenciária (deixar de repassar contribuições descontadas) e sonegação de contribuição previdenciária `[VERIFICAR: tipos penais no Código Penal, arts. 168-A e 337-A]`.
+- **Ilícito previdenciário:** apropriação indébita previdenciária (deixar de repassar contribuições descontadas) e sonegação de contribuição previdenciária (Código Penal, arts. 168-A e 337-A — `DEL2848compilado.pdf`).
 
 > **Síntese:** recolhimento previdenciário no dia 20 sem expediente bancário **antecipa** (não prorroga!).
 
@@ -84,4 +84,4 @@ Uma empresa paga no mês: salário base (R$ 5.000), FGTS depositado em conta vin
 - [ ] Lembro que o **salário-maternidade** integra o salário de contribuição?
 - [ ] Sei que **FGTS, PLR e aviso prévio indenizado** não integram o SC (art. 28, § 9º)?
 - [ ] Lembro da regra do **dia 20** (antecipa se não útil) e da retenção de **11%** (art. 31)?
-- [ ] Conferi o `[VERIFICAR]` dos arts. 168-A e 337-A do Código Penal?
+- [ ] Revisei os arts. 168-A e 337-A do Código Penal (`DEL2848compilado.pdf`)?

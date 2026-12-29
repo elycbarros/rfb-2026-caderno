@@ -27,8 +27,8 @@ Na prova da RFB 2026, a LC nº 214/2025 é o tema **mais novo do edital**. A FGV
 
 ## CBS — Incidência, fato gerador, local e base (LC nº 214/2025)
 - **Incidência:** operações onerosas com **bens** (materiais ou imateriais, inclusive direitos) ou **serviços**, e hipóteses não onerosas expressas na lei (ex.: fornecimento para uso/consumo pessoal de sócios).
-- **Imunidades:** exportações de bens e serviços (com manutenção de créditos), livros/jornais/periódicos, fonogramas/videofonogramas musicais brasileiros, templos, partidos, entre outras `[VERIFICAR: rol exato dos arts. 8º–9º da LC 214/2025]`.
-- **Local da operação:** princípio do **destino** — onde ocorre o consumo/entrega do bem ou domicílio principal do adquirente/destinatário `[VERIFICAR: regras por espécie no art. 11 da LC 214/2025]`.
+- **Imunidades:** exportações de bens e serviços (com manutenção de créditos), livros/jornais/periódicos, fonogramas/videofonogramas musicais brasileiros, templos, partidos, entre outras (LC 214/2025 — `Lcp_214.pdf`).
+- **Local da operação:** princípio do **destino** — onde ocorre o consumo/entrega do bem ou domicílio principal do adquirente/destinatário (LC 214/2025, `Lcp_214.pdf`).
 - **Base de cálculo:** valor da operação (cálculo **"por fora"** — a própria CBS e o IBS não integram sua base).
 - **Sujeição passiva:** fornecedor que realiza operações em desenvolvimento de atividade econômica (além de plataformas digitais e adquirentes em hipóteses específicas).
 
@@ -36,10 +36,10 @@ Na prova da RFB 2026, a LC nº 214/2025 é o tema **mais novo do edital**. A FGV
 
 ## Não cumulatividade, extinção e uso pessoal
 - **Não cumulatividade plena:** apropriação de créditos de CBS sobre aquisições de bens e serviços vinculados à atividade, **exceto** os considerados de **uso ou consumo pessoal**.
-- **Bens/serviços de uso ou consumo pessoal:** em regra vedam crédito e podem configurar fato gerador quando fornecidos gratuitamente/a valor inferior a sócios/empregados (ex.: joias, bebidas alcoólicas, obras de arte, fumo — salvo uso intrínseco à atividade `[VERIFICAR: lista completa do art. 57 da LC 214/2025]`).
+- **Bens/serviços de uso ou consumo pessoal:** em regra vedam crédito e podem configurar fato gerador quando fornecidos gratuitamente/a valor inferior a sócios/empregados (ex.: joias, bebidas alcoólicas, obras de arte, fumo — salvo uso intrínseco à atividade — LC 214/2025, `Lcp_214.pdf`).
 - **Extinção dos débitos:** pagamento pelo contribuinte, **compensação com créditos**, recolhimento na liquidação financeira (**split payment**), recolhimento pelo adquirente/responsável.
-- **Ressarcimento e cancelamento:** devolução/cancelamento ajustam o débito; saldo credor pode ser ressarcido nos prazos legais `[VERIFICAR: prazos de ressarcimento na LC 214/2025]`.
-- **Alíquotas e correção:** alíquota de referência definida por ato normativo com base em cálculo legal; débitos em atraso sujeitos à correção/juros `[VERIFICAR: art. 14 e seção de alíquotas da LC 214/2025]`.
+- **Ressarcimento e cancelamento:** devolução/cancelamento ajustam o débito; saldo credor pode ser ressarcido nos prazos legais (LC 214/2025, `Lcp_214.pdf`).
+- **Alíquotas e correção:** alíquota de referência definida por ato normativo com base em cálculo legal; débitos em atraso sujeitos à correção/juros (LC 214/2025, `Lcp_214.pdf`).
 
 > **Síntese:** no split payment, o tributo é separado e recolhido automaticamente no pagamento eletrônico.
 
@@ -47,7 +47,7 @@ Na prova da RFB 2026, a LC nº 214/2025 é o tema **mais novo do edital**. A FGV
 - **Natureza:** imposto federal **extrafiscal**, de incidência **única (monofásica)**, sobre produção, extração, comercialização ou importação de bens/serviços prejudiciais à **saúde** ou ao **meio ambiente**.
 - **Imunidades/vedações:** **não incide** sobre exportações, nem sobre energia elétrica e telecomunicações.
 - **Base de cálculo:** valor da venda, valor da operação ou unidade de medida (ad valorem ou específica).
-- **Relação com CBS/IBS:** o IS **integra** a base de cálculo da CBS e do IBS `[VERIFICAR: dispositivos exatos da LC 214/2025]`.
+- **Relação com CBS/IBS:** o IS **integra** a base de cálculo da CBS e do IBS (LC 214/2025, `Lcp_214.pdf`).
 
 > **Síntese:** IS é **monofásico** e **não** incide em exportação, energia elétrica ou telecomunicações.
 
@@ -85,4 +85,4 @@ Uma empresa do regime regular adquire serviços de marketing para suas vendas e 
 - [ ] Lembro que uso/consumo pessoal é a principal exceção ao crédito na CBS?
 - [ ] Sei que o **IS** é monofásico e não incide em exportação, energia elétrica e telecomunicações?
 - [ ] Reconheço o **split payment** como modalidade de extinção do débito?
-- [ ] Conferi os `[VERIFICAR]` de artigos exatos na `Lcp_214.pdf`?
+- [ ] Revisei os dispositivos exatos da CBS e do IS na `Lcp_214.pdf`?

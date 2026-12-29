@@ -87,4 +87,4 @@ PJ optante pelo Lucro Presumido no trimestre auferiu R$ 1.000.000,00 de receita 
 - [ ] Decorei as principais indedutibilidades do art. 13 da Lei nº 9.249/1995?
 - [ ] Diferencio apuração trimestral (definitiva) de anual por estimativa (só Lucro Real)?
 - [ ] Lembro dos percentuais básicos de presunção (8% e 32%)?
-- [ ] Conferi os `[VERIFICAR]` (alíquotas da CSLL e Lei nº 14.596/2023)?
+- [ ] Revisei as alíquotas da CSLL (`L7689.pdf`) e preços de transferência (`L14596.pdf`)?
