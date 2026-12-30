@@ -45,6 +45,7 @@ O formato da pegadinha é derivado da banca declarada na matriz (Cebraspe: certo
 8. **Cobertura rastreável.** Cada mapa cita no cabeçalho: edital, código do item da matriz, matéria e fonte usada.
 9. **Não copie material de cursinhos.** Use apenas fontes públicas primárias e redação própria.
 10. **Trabalhe em lotes pequenos** (uma matéria ou até 15 itens por vez) e pare para revisão do Ely antes do próximo lote.
+11. **Não use GitHub Actions storage.** É proibido criar workflows, artifacts ou caches do GitHub Actions (regra geral da conta `elycbarros`).
 
 ## Fluxo de trabalho
 1. **Matriz:** extrair do PDF do edital para `matriz/<edital>.json` seguindo `matriz/schema.md`. Conferir contagem de itens contra o edital.
