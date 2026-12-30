@@ -1240,3 +1240,38 @@ body[data-orientacao="retrato"] .capa-corpo {
   font-weight: 800;
   letter-spacing: 0.12em;
 }
+
+/* Logo da Receita Federal no hero da capa */
+.capa-hero-main {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8mm;
+}
+.capa-hero-main .capa-hero-body {
+  flex: 1;
+}
+.capa-logo-box {
+  flex: 0 0 auto;
+  background: rgba(255, 255, 255, 0.96);
+  padding: 3.5mm 4.5mm;
+  border-radius: 2mm;
+  border: 1.2pt solid rgba(180, 125, 30, 0.65);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.22);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.capa-logo {
+  display: block;
+  max-height: 22mm;
+  max-width: 52mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+body[data-orientacao="retrato"] .capa-logo {
+  max-height: 20mm;
+  max-width: 44mm;
+}

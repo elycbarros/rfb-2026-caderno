@@ -471,6 +471,16 @@ def main():
             f'<span class="capa-chip">{html.escape(m)}</span>' for m in materias_unicas
         )
         capa_sub_extra = f" • {len(anexos_list)} anexos" if anexos_list else ""
+        import base64 as _b64
+        logo_path = CSS_PATH.parent / "logo-receita-federal.png"
+        logo_html = ""
+        if logo_path.is_file():
+            b64_logo = _b64.b64encode(logo_path.read_bytes()).decode("ascii")
+            logo_html = (
+                f'<div class="capa-logo-box">'
+                f'<img class="capa-logo" src="data:image/png;base64,{b64_logo}" alt="Receita Federal" />'
+                f'</div>'
+            )
         capa = (
             '<section class="capa capa-dossie">'
             '<div class="capa-hero">'
@@ -486,11 +496,14 @@ def main():
             '<span class="capa-selo">DOSSIÊ FISCAL · RFB 2026</span>'
             '<span class="capa-banca">BANCA FGV · EDITAL Nº 1/2026</span>'
             '</div>'
+            '<div class="capa-hero-main">'
             '<div class="capa-hero-body">'
             '<div class="capa-eyebrow">CADERNO DE MAPAS MENTAIS DE REVISÃO</div>'
             f'<h1>{html.escape(titulo_vol)}</h1>'
-            '<p class="capa-subtitulo">Analista-Tributário da Receita Federal do Brasil (ATRFB) — '
+            '<p class="capa-subtitulo">Analista-Tributário e Auditor-Fiscal da Receita Federal do Brasil — '
             '1 página A4 por tema, com fontes primárias oficiais e pegadinhas no padrão FGV.</p>'
+            '</div>'
+            f'{logo_html}'
             '</div>'
             '</div>'
             '<div class="capa-corpo">'
